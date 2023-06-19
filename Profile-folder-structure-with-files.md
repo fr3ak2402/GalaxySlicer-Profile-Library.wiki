@@ -1,8 +1,43 @@
-* `vendor`
-  * `assets`
-    * `buildplate`
-    * `cover`
-    * `hotend`
-  * `filament`
-  * `machine`
-  * `process`
+The following files are placed in the following folders of the structure:
+
+* `profiles`
+  * `vendor`
+    * `assets`
+      * `buildplate`
+        * {Printer manufacturer}_{machine name}_buildplate_model.stl
+        * {Printer manufacturer}_{machine name}_buildplate_texture.png
+      * `cover`
+        * {Printer manufacturer} {machine name}_cover.png
+      * `hotend`
+        * {Printer manufacturer}_{machine name}_hotend.stl
+    * `filament`
+      * {Printer manufacturer} Generic {filament type}.json
+      * {Filament vendor} {filament type}.json
+    * `machine`
+      * {Printer manufacturer} {machine name}.json
+      * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
+    * `process`
+      * {layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
+  * {Printer manufacturer}.json
+
+## Example:
+
+* `profiles`
+  * `Snapmaker`
+    * `assets`
+      * `buildplate`
+        * snapmaker_j1_buildplate_model.stl
+        * snapmaker_j1_buildplate_texture.png
+      * `cover`
+        * Snapmaker J1_cover.png
+      * `hotend`
+        * snapmaker_j1_hotend.stl
+    * `filament`
+      * Snapmaler Generic PLA.json
+      * AddNorth PLA.json
+    * `machine`
+      * Snapmaker J1.json
+      * Snapmaker J1 (0.4 nozzle).json
+    * `process`
+      * 0.20mm Standard @Snapmaker J1 (0.4 nozzle).json
+  * Snapmaker.json
