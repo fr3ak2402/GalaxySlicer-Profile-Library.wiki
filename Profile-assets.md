@@ -24,6 +24,7 @@ The following should be noted with the model, the following buttons and texts sh
 The following programs can be used to create the texture: `Adobe Photoshop`, `Adobe Illustrator`, `Affinity Photo`, `Affinity Designer`
 
 **Note:** The size unit must be changed from pixels to mm. 
+
 The texture must be 10mm wider (X) than the width of the STL model. In addition, the height must be 20mm higher (Y) than that of the STL model.
 
 This is necessary so that the texture fits exactly on the STL model and is centered on the model.
