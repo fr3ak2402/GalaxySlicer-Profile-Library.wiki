@@ -1,6 +1,6 @@
 ## Printer cover:
 
-The covers of the printers should have a size of 180x180 pixel. In addition, the background should be transparent. The printer itself on the image should have a size of 160x160 pixels and be placed centered on the image.
+The covers of the printers should have a size of `180x180 pixels`. In addition, the background should be transparent. The printer itself on the image should have a size of `160x160 pixels` and be placed centered on the image.
 
 The perspective of the printer should be such that the front left corner of the printer is facing forward so that the left side and the front side of the printer can be seen.
 
