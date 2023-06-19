@@ -2,7 +2,7 @@
 
 This wiki describes the guidelines for library profiles that must be followed when creating new profiles or adding to existing ones. The guidelines ensure a uniform structure of the profiles and easy maintenance of the profiles. 
 
-> Deviations from the guidelines in the profiles lead to incorrect processing by the Profile Manager.
+> Deviations from the guidelines in the profiles lead to incorrect processing by the Profile Manager or the OrcaSlicer.
 
 **The following guidelines are explained in more detail in this wiki:**
 
