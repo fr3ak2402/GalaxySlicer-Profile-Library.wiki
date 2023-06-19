@@ -1,38 +1,46 @@
 ## The following prefixes have been set to name the file names as follows:
 
-**Printer family filenames:**
+### **Printer family filenames:**
 Printer family -> `{Printer manufacturer}.json`
 
-**Filament filenames:**
+### **Filament filenames:**
 Generic filament -> `{Printer manufacturer} Generic {filament type}.json`
+
 Vendor filament -> `{Filament vendor} {filament type}.json`
 
-**Printer machine filenames:**
+### **Printer machine filenames:**
 Printer machine -> `{Printer manufacturer} {machine name}.json`
 
-Note: The Model_ID in the machine file is set as follows -> {Printer manufacturer}-{machine name}
+**Note:** The Model_ID in the machine file is set as follows -> {Printer manufacturer}-{machine name}
 A few things have to be considered here, which I will show in examples
 
 Printer machine nozzle -> `{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json`
 
-**Printer process filenames:**
+### **Printer process filenames:**
 Printer process -> `{layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json`
 
-**Printer assets filenames:**
+### **Printer assets filenames:**
 Printer thumbnail -> `{Printer manufacturer} {machine name}_cover.png (180x180) pixels`
+
 Buildplate model -> `{Printer manufacturer}_{machine name}_buildplate_model.stl`
-Buildplate texture -> `{Printer manufacturer}_{machine name}_buildplate_texture.png` or `{Printer manufacturer}_{machine name}_buildplate_texture.svg`
+
+Buildplate texture (PNG) -> `{Printer manufacturer}_{machine name}_buildplate_texture.png`
+
+Buildplate texture (SVG) -> `{Printer manufacturer}_{machine name}_buildplate_texture.svg`
+
+
 Hotend model -> `{Printer manufacturer}_{machine name}_hotend.stl`
 
-If the printer is from a series or generation, the file will be named as follows:
+**If the printer is from a series or generation, the file will be named as follows:**
 
 Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 
-Note: This is only valid if the complete series and generation used the same hortend. Otherwise a separate hotend is created for each printer.
+**Note:** This is only valid if the complete series and generation used the same hortend. Otherwise a separate hotend is created for each printer.
 
 ## Examples:
 
 `Example Qidi:`
+
 **Printer family filenames:**
 `Qidi.json`
 
@@ -56,6 +64,7 @@ Note: This is only valid if the complete series and generation used the same hor
 `qidi_xseries_gen3_hotend.stl`
 
 `Example Snapmaker:`
+
 **Printer family filenames:**
 `Snapmaker.json`
 
@@ -78,7 +87,10 @@ Note: This is only valid if the complete series and generation used the same hor
 `snapmaker_j1_buildplate_texture.png`
 `snapmaker_j1_hotend.stl`
 
-**Model_ID:**
+***
+
+### **Model_ID:**
+
 `Example Qidi:`
 
 Qidi X-Max 3 -> `Qidi-XMax-3`
