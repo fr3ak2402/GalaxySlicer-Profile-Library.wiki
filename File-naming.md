@@ -4,9 +4,11 @@
 Printer family -> `{Printer manufacturer}.json`
 
 ### **Filament filenames:**
-Generic filament @base -> `{Printer manufacturer} Generic {filament type}.json`
+Generic filament (base) -> `{Printer manufacturer} Generic {filament type} @base.json`
+Generic filament (nozzle diameter) -> `{Printer manufacturer} Generic {filament type} @{nozzle diameter} nozzle.json`
 
-Vendor filament -> `{Filament vendor} {filament type}.json`
+Vendor filament (base) -> `{Filament vendor} {filament type} @base.json`
+Vendor filament (nozzle diameter) -> `{Filament vendor} {filament type} @{nozzle diameter} nozzle.json`
 
 ### **Printer machine filenames:**
 Printer machine -> `{Printer manufacturer} {machine name}.json`
@@ -69,8 +71,11 @@ Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 `Snapmaker.json`
 
 **Filament filenames:**
-`Snapmaker Generic PLA.json`
-`AddNorth ePLA.json`
+`Snapmaker Generic PLA @base.json`
+`Snapmaker Generic PLA @0.4 nozzle.json`
+
+`AddNorth ePLA @base.json`
+`AddNorth ePLA @0.4 nozzle.json`
 
 **Printer machine filenames:**
 `Snapmaker J1.json`
