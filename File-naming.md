@@ -5,9 +5,11 @@ Printer family -> `{Printer manufacturer}.json`
 
 ### **Filament filenames:**
 Generic filament (base) -> `{Printer manufacturer} Generic {filament type} @base.json`
+
 Generic filament (nozzle diameter) -> `{Printer manufacturer} Generic {filament type} @{nozzle diameter} nozzle.json`
 
 Vendor filament (base) -> `{Filament vendor} {filament type} @base.json`
+
 Vendor filament (nozzle diameter) -> `{Filament vendor} {filament type} @{nozzle diameter} nozzle.json`
 
 ### **Printer machine filenames:**
