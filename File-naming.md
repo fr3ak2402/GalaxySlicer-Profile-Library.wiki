@@ -4,7 +4,7 @@
 Printer family -> `{Printer manufacturer}.json`
 
 ### **Filament filenames:**
-Generic filament -> `{Printer manufacturer} Generic {filament type}.json`
+Generic filament @base -> `{Printer manufacturer} Generic {filament type}.json`
 
 Vendor filament -> `{Filament vendor} {filament type}.json`
 
