@@ -11,8 +11,10 @@ The following files are placed in the following folders of the structure:
       * `hotend`
         * {Printer manufacturer}_{machine name}_hotend.stl
     * `filament`
-      * {Printer manufacturer} Generic {filament type}.json
-      * {Filament vendor} {filament type}.json
+      * {Printer manufacturer} Generic {filament type} @base.json
+      * {Printer manufacturer} Generic {filament type} @{nozzle diameter} nozzle.json
+      * {Filament vendor} {filament type} @base.json
+      * {Filament vendor} {filament type} @{nozzle diameter} nozzle.json
     * `machine`
       * {Printer manufacturer} {machine name}.json
       * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
@@ -33,8 +35,10 @@ The following files are placed in the following folders of the structure:
       * `hotend`
         * snapmaker_j1_hotend.stl
     * `filament`
-      * Snapmaler Generic PLA.json
-      * AddNorth PLA.json
+      * Snapmaler Generic PLA @base.json
+      * Snapmaler Generic PLA @0.4 nozzle.json
+      * AddNorth PLA @base.json
+      * AddNorth PLA @0.4 nozzle.json
     * `machine`
       * Snapmaker J1.json
       * Snapmaker J1 (0.4 nozzle).json
