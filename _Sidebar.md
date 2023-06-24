@@ -1,7 +1,7 @@
 ## Wiki
 
 * **[Home](https://github.com/fr3ak2402/OrcaSlicer-Profile-Library/wiki)**
-* **[Profile differences](https://github.com/fr3ak2402/OrcaSlicer-Profile-Library/wiki/Profile-differences)**
+* **[Profile differences](https://github.com/fr3ak2402/OrcaSlicer-Profile-Library/wiki/Difference-between-Profile-Version-(1.x)-and-(2.x))**
 
 ## How to
 
