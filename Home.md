@@ -8,3 +8,5 @@ This wiki describes the guidelines for library profiles that must be followed wh
 
 * [Creation of new profiles](https://github.com/fr3ak2402/OrcaSlicer-Profile-Library/wiki/Creating-a-profile) 
 
+* [Creating a pull request](https://github.com/fr3ak2402/OrcaSlicer-Profile-Library/wiki/Creation-of-a-pull-request)
+
