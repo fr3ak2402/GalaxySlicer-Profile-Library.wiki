@@ -46,15 +46,20 @@ Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 `Example Qidi:`
 
 **Printer family filenames:**
+
 `Qidi.json`
 
 **Filament filenames:**
+
 `Qidi Generic PLA.json`
+
 `AddNorth ePLA.json`
 
 **Printer machine filenames:**
 `Qidi X-Max 3.json`
+
 `Qidi X-Max 3 (0.4 nozzle).json`
+
 `Qidi X-Max 3 (0.6 nozzle).json`
 
 **Printer process filenames:**
@@ -62,36 +67,53 @@ Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 `0.20mm Standard @Qidi Xmax3 (0.6 nozzle)`
 
 **Printer assets filenames:**
+
 `Qidi X-Max 3_cover.png`
+
 `qidi_xmax3_buildplate_model.stl`
+
 `qidi_xmax3_buildplate_texture.png`
+
 `qidi_xseries_gen3_hotend.stl`
 
 `Example Snapmaker:`
 
 **Printer family filenames:**
+
 `Snapmaker.json`
 
 **Filament filenames:**
+
 `Snapmaker Generic PLA @base.json`
+
 `Snapmaker Generic PLA @0.4 nozzle.json`
 
 `AddNorth ePLA @base.json`
+
 `AddNorth ePLA @0.4 nozzle.json`
 
 **Printer machine filenames:**
+
 `Snapmaker J1.json`
+
 `Snapmaker J1 (0.4 nozzle).json`
+
 `Snapmaker J1 (0.6 nozzle).json`
 
 **Printer process filenames:**
+
 `0.20mm Standard @Snapmaker J1 (0.4 nozzle)`
+
 `0.20mm Standard @Snapmaker J1 (0.6 nozzle)`
 
 **Printer assets filenames:**
+
 `Snapmaker J1_cover.png`
+
 `snapmaker_j1_buildplate_model.stl`
+
 `snapmaker_j1_buildplate_texture.png`
+
 `snapmaker_j1_hotend.stl`
 
 ***
@@ -101,13 +123,17 @@ Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 `Example Qidi:`
 
 Qidi X-Max 3 -> `Qidi-XMax-3`
+
 Qidi X-Max -> `Qidi-XMax`
+
 Qidi X-CF Pro -> `Qidi-XCF-Pro`
 
 `Example Snapmaker:`
 
 Snapmaker J1-> `Snapmaker-J1`
+
 Snapmaker A250-> `Snapmaker-A250`
+
 Snapmaker A350-> `Snapmaker-A350`
 
 `Example Creality:`
