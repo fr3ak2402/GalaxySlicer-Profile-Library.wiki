@@ -17,9 +17,10 @@ The following files are placed in the following folders of the structure:
       * {Filament vendor} {filament type} @{nozzle diameter} nozzle.json
     * `machine`
       * {Printer manufacturer} {machine name}.json
-      * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
+      * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json `(Single extruder)`
+      * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle) ({machine variant}).json `(Mixer, Dual, IDEX, Left, Right)`
     * `process`
-      * {layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle) ({machine variant}).json
+      * {layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
   * {Printer manufacturer}.json
 
 ## Example:
