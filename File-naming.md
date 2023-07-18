@@ -18,7 +18,9 @@ Printer machine -> `{Printer manufacturer} {machine name}.json`
 **Note:** The Model_ID in the machine file is set as follows -> {Printer manufacturer}-{machine name}
 A few things have to be considered here, which I will show in examples
 
-Printer machine nozzle -> `{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json`
+Printer machine nozzle (Single Extruder) -> `{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json`
+
+Printer machine nozzle (Mixer, Dual, IDEX, Left, Right) -> `{Printer manufacturer} {machine name} ({nozzle diameter} nozzle) ({machine variant}).json`
 
 ### **Printer process filenames:**
 Printer process -> `{layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json`
@@ -96,9 +98,9 @@ Hotend model -> `{Printer manufacturer}_{series name}_{gen number}_hotend.stl`
 
 `Snapmaker J1.json`
 
-`Snapmaker J1 (0.4 nozzle).json`
+`Snapmaker J1 (0.4 nozzle) (IDEX).json`
 
-`Snapmaker J1 (0.6 nozzle).json`
+`Snapmaker J1 (0.6 nozzle) (IDEX).json`
 
 **Printer process filenames:**
 
