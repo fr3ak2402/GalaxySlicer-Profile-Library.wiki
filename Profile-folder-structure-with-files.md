@@ -19,7 +19,7 @@ The following files are placed in the following folders of the structure:
       * {Printer manufacturer} {machine name}.json
       * {Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
     * `process`
-      * {layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle).json
+      * {layer height}mm {quality} @{Printer manufacturer} {machine name} ({nozzle diameter} nozzle) ({machine variant}).json
   * {Printer manufacturer}.json
 
 ## Example:
@@ -41,7 +41,7 @@ The following files are placed in the following folders of the structure:
       * AddNorth PLA @0.4 nozzle.json
     * `machine`
       * Snapmaker J1.json
-      * Snapmaker J1 (0.4 nozzle).json
+      * Snapmaker J1 (0.4 nozzle) (IDEX).json
     * `process`
       * 0.20mm Standard @Snapmaker J1 (0.4 nozzle).json
   * Snapmaker.json
