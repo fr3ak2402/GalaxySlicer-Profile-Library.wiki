@@ -6,6 +6,8 @@
 
 * **[Profile version differences](https://github.com/fr3ak2402/GalaxySlicer-Profile-Library/wiki/Difference-between-Profile-Version-(1.x)-and-(2.x))**
 
+* **[Supported printers](https://github.com/fr3ak2402/GalaxySlicer-Profile-Library/wiki/Supported-printers)**
+
 ## How to
 
 * **[Creating a profile](https://github.com/fr3ak2402/GalaxySlicer-Profile-Library/wiki/Creating-a-profile)**
