@@ -2,42 +2,42 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| M5 | | ✅ | ✅ |  | ✅ | ✅ |
+| M5 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Anycubic
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| 4Max Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| 4Max Pro 2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Chiron | | ✅ | ✅ |  | ✅ | ✅ |
-| Kobra Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| Kobra Max | | ✅ | ✅ |  | ✅ | ✅ |
-| Viper | | ✅ | ✅ |  | ✅ | ✅ |
-| i3 Mega S | | ✅ | ✅ |  | ✅ | ✅ |
+| 4Max Pro | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 4Max Pro 2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Chiron | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Kobra Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Kobra Max | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Viper | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| i3 Mega S | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## BIQU
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| B1 | | ✅ | ✅ |  | ✅ | ✅ |
-| BX | | ✅ | ✅ |  | ✅ | ✅ |
-| Hurakan | | ✅ | ✅ |  | ✅ | ✅ |
+| B1 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| BX | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Hurakan | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Creality
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| CR-10 Max | | ✅ | ✅ |  | ✅ | ✅ |
-| CR-10 V2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-3 S1 | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-3 V2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-5 | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-5 Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-5 Pro (2019) | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-5 S1 | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-5S | | ✅ | ✅ |  | ✅ | ✅ |
-| Ender-6 | | ✅ | ✅ |  | ✅ | ✅ |
+| CR-10 Max | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| CR-10 V2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-3 S1 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-3 V2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-5 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-5 Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-5 Pro (2019) | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-5 S1 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-5S | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ender-6 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 | K1 | |  | ✅ |  | ✅ | ✅ |
 | K1 Max | |  | ✅ |  | ✅ | ✅ |
 
@@ -45,146 +45,146 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Neptune | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 2D | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 2S | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 3 | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 3 Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 3 Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 3 Max | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune X | | ✅ | ✅ |  | ✅ | ✅ |
+| Neptune | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 2D | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 2S | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 3 Pro | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 3 Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune 3 Max | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Neptune X | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## FLSun
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Q5 | | ✅ | ✅ |  | ✅ | ✅ |
-| QQ-S Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| Super Racer | | ✅ | ✅ |  | ✅ | ✅ |
-| V400 | | ✅ | ✅ |  | ✅ | ✅ |
+| Q5 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| QQ-S Pro | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Super Racer | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V400 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Folgertech
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| FT-5 | | ✅ | ✅ |  | ✅ | ✅ |
-| FT-6 | | ✅ | ✅ |  | ✅ | ✅ |
-| i3 | | ✅ | ✅ |  | ✅ | ✅ |
+| FT-5 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FT-6 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| i3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Lotmaxx
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| SC-10 | | ✅ | ✅ |  | ✅ | ✅ |
+| SC-10 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Prusa
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| MINI | | ✅ | ✅ |  | ✅ | ✅ |
-| MK3S | | ✅ | ✅ |  | ✅ | ✅ |
+| MINI | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| MK3S | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Qidi
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| X-Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| X-Max | | ✅ | ✅ |  | ✅ | ✅ |
-| X-CF Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| X-Smart 3 | | ✅ | ✅ |  | ✅ | ✅ |
-| X-Plus 3 | | ✅ | ✅ |  | ✅ | ✅ |
-| X-Max 3 | | ✅ | ✅ |  | ✅ | ✅ |
+| X-Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| X-Max | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| X-CF Pro | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| X-Smart 3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| X-Plus 3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| X-Max 3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Raise3D
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| E3 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro2 Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro3 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro3 Plus | | ✅ | ✅ |  | ✅ | ✅ |
+| E3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pro2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pro2 Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pro3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pro3 Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## RatRig
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| V-Cast | | ✅ | ✅ |  | ✅ | ✅ |
-| V-Core 3 200 | | ✅ | ✅ |  | ✅ | ✅ |
-| V-Core 3 300 | | ✅ | ✅ |  | ✅ | ✅ |
-| V-Core 3 400 | | ✅ | ✅ |  | ✅ | ✅ |
-| V-Core 3 500 | | ✅ | ✅ |  | ✅ | ✅ |
-| V-Minion | | ✅ | ✅ |  | ✅ | ✅ |
+| V-Cast | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V-Core 3 200 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V-Core 3 300 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V-Core 3 400 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V-Core 3 500 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| V-Minion | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## SecKit
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Go3 | | ✅ | ✅ |  | ✅ | ✅ |
-| SK-Tank | | ✅ | ✅ |  | ✅ | ✅ |
+| Go3 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SK-Tank | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Snapmaker
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| A250 | | ✅ | ✅ |  | ✅ | ✅ |
-| A350 | | ✅ | ✅ |  | ✅ | ✅ |
-| Artisan | | ✅ | ✅ |  | ✅ | ✅ |
-| J1 | IDEX | ✅ | ✅ |  | ✅ | ✅ |
+| A250 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| A350 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Artisan | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| J1 | IDEX | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Sovol
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| SV01 Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| SV02 | | ✅ | ✅ |  | ✅ | ✅ |
-| SV05 | | ✅ | ✅ |  | ✅ | ✅ |
-| SV06 | | ✅ | ✅ |  | ✅ | ✅ |
-| SV06 Plus | | ✅ | ✅ |  | ✅ | ✅ |
+| SV01 Pro | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SV02 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SV05 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SV06 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SV06 Plus | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Tronxy
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| X5SA 400 | | ✅ | ✅ |  | ✅ | ✅ |
+| X5SA 400 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## TwoTrees
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| SP-5 | | ✅ | ✅ |  | ✅ | ✅ |
+| SP-5 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## UltiMaker
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| 2 | | ✅ | ✅ |  | ✅ | ✅ |
+| 2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Vivedino
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Troodon 2 | | ✅ | ✅ |  | ✅ | ✅ |
+| Troodon 2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Voron
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| 0.1 | | ✅ | ✅ |  | ✅ | ✅ |
-| 2.4 250 | | ✅ | ✅ |  | ✅ | ✅ |
-| 2.4 300 | | ✅ | ✅ |  | ✅ | ✅ |
-| 2.4 350 | | ✅ | ✅ |  | ✅ | ✅ |
-| Trident 250 | | ✅ | ✅ |  | ✅ | ✅ |
-| Trident 300 | | ✅ | ✅ |  | ✅ | ✅ |
-| Trident 350 | | ✅ | ✅ |  | ✅ | ✅ |
+| 0.1 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 2.4 250 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 2.4 300 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 2.4 350 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trident 250 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trident 300 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trident 350 | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Voxelab
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Aquila X2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Aries | | ✅ | ✅ |  | ✅ | ✅ |
+| Aquila X2 | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Aries | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Vzbot
 
