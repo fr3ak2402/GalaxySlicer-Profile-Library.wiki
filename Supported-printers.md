@@ -100,11 +100,11 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| E3 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro2 Plus | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro3 | | ✅ | ✅ |  | ✅ | ✅ |
-| Pro3 Plus | | ✅ | ✅ |  | ✅ | ✅ |
+| E3 | IDEX | ✅ | ✅ |  | ✅ | ✅ |
+| Pro2 | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
+| Pro2 Plus | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
+| Pro3 | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
+| Pro3 Plus | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
 
 ## RatRig
 
@@ -138,7 +138,7 @@
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | SV01 Pro | | ✅ | ✅ |  | ✅ | ✅ |
-| SV02 | | ✅ | ✅ |  | ✅ | ✅ |
+| SV02 | Dual, Mixer | ✅ | ✅ |  | ✅ | ✅ |
 | SV05 | | ✅ | ✅ |  | ✅ | ✅ |
 | SV06 | | ✅ | ✅ |  | ✅ | ✅ |
 | SV06 Plus | | ✅ | ✅ |  | ✅ | ✅ |
