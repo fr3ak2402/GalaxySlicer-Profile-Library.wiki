@@ -25,8 +25,8 @@ The following programs can be used to create the texture: `Adobe Photoshop`, `Ad
 
 **Note:** The size unit must be changed from pixels to mm. 
 
-The texture must be 10mm wider (X) than the width of the STL model. In addition, the height must be 20mm higher (Y) than that of the STL model.
+The texture must be `10mm` wider (X) than the width of the STL model. In addition, the height must be `20mm` higher (Y) than that of the STL model.
 
 This is necessary so that the texture fits exactly on the STL model and is centered on the model.
 
-The manufacturer's logo should be placed in the lower left corner, but some spacing must be allowed for here. This is as follows: 18mm must be kept from the bottom edge and 5mm must be kept from the left edge
+The manufacturer's logo should be placed in the lower left corner, but some spacing must be allowed for here. This is as follows: `18mm` must be kept from the bottom edge and `5mm` must be kept from the left edge
