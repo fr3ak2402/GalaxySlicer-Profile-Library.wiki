@@ -1,4 +1,4 @@
-> ¹ Are not managed in the Profile Library
+> **¹** Are not managed in the Profile Library
 
 ## Anker
 
