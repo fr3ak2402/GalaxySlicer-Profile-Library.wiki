@@ -16,6 +16,16 @@
 | Viper | | ✅ | ✅ |  | ✅ | ✅ |
 | i3 Mega S | | ✅ | ✅ |  | ✅ | ✅ |
 
+## BambuLab
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| P1P | | ✅ | ✅ |  | ✅ | ✅ |
+| P1S | | ✅ | ✅ |  | ✅ | ✅ |
+| X1 | | ✅ | ✅ |  | ✅ | ✅ |
+| X1-Carbon | | ✅ | ✅ |  | ✅ | ✅ |
+
+
 ## BIQU
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
