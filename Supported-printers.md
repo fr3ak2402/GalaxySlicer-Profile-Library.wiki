@@ -1,3 +1,5 @@
+> ¹ Are not managed in the Profile Library
+
 ## Anker
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
@@ -16,7 +18,7 @@
 | Viper | | ✅ | ✅ |  | ✅ | ✅ |
 | i3 Mega S | | ✅ | ✅ |  | ✅ | ✅ |
 
-## BambuLab
+## BambuLab¹
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -52,6 +54,14 @@
 | Ender-6 | | ✅ | ✅ |  | ✅ | ✅ |
 | K1 | |  | ✅ |  | ✅ | ✅ |
 | K1 Max | |  | ✅ |  | ✅ | ✅ |
+
+## Custom¹
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Klipper | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Marlin | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| RepRap | | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Elegoo
 
