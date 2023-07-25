@@ -134,7 +134,7 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| V-Cast | | ✅ | ✅ |  | ✅ | ✅ |
+| V-Cast | IDEX | ✅ | ✅ |  | ✅ | ✅ |
 | V-Core 3 200 | | ✅ | ✅ |  | ✅ | ✅ |
 | V-Core 3 300 | | ✅ | ✅ |  | ✅ | ✅ |
 | V-Core 3 400 | | ✅ | ✅ |  | ✅ | ✅ |
