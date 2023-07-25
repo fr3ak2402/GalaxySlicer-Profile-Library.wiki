@@ -28,6 +28,8 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| CR-6 SE | | ✅ | ✅ |  | ✅ | ✅ |
+| CR-6 Max | | ✅ | ✅ |  | ✅ | ✅ |
 | CR-10 Max | | ✅ | ✅ |  | ✅ | ✅ |
 | CR-10 V2 | | ✅ | ✅ |  | ✅ | ✅ |
 | Ender-3 S1 | | ✅ | ✅ |  | ✅ | ✅ |
