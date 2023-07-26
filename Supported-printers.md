@@ -69,7 +69,7 @@
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | Neptune | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 2 | | ✅ | ✅ |  | ✅ | ✅ |
-| Neptune 2D | | ✅ | ✅ |  | ✅ | ✅ |
+| Neptune 2D | Dual | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 2S | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 3 | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 3 Pro | | ✅ | ✅ |  | ✅ | ✅ |
@@ -91,7 +91,7 @@
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | FT-5 | | ✅ | ✅ |  | ✅ | ✅ |
-| FT-6 | | ✅ | ✅ |  | ✅ | ✅ |
+| FT-6 | Dual | ✅ | ✅ |  | ✅ | ✅ |
 | i3 | | ✅ | ✅ |  | ✅ | ✅ |
 
 ## Lotmaxx
