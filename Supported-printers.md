@@ -94,6 +94,13 @@
 | FT-6 | Dual | ✅ | ✅ |  | ✅ | ✅ |
 | i3 | | ✅ | ✅ |  | ✅ | ✅ |
 
+## JGMaker
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Artist-D | IDEX | ✅ | ✅ |  | ✅ | ✅ |
+| Artist-D Pro | IDEX | ✅ | ✅ |  | ✅ | ✅ |
+
 ## Lotmaxx
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
