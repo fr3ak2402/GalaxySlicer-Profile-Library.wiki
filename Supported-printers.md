@@ -103,6 +103,12 @@
 | Artist-D | IDEX | ✅ | ✅ |  | ✅ | ✅ |
 | Artist-D Pro | IDEX | ✅ | ✅ |  | ✅ | ✅ |
 
+## KiS-3d
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| S235 EVO | | ✅ | ✅ |  | ✅ | ✅ |
+
 ## Lotmaxx
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
