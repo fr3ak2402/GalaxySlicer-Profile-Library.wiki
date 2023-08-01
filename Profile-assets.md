@@ -14,7 +14,7 @@ The perspective of the printer should be such that the front left corner of the 
 ## Buildplate STL-Model:
 The origin point of the model must be in the center of the printable area.In addition, the model should be one millimeter larger than the print area of the printer so that there is a small border around the printable area.
 
-**Note:** In Fusion360, the model must be moved again by -0.5mm in the X & Y direction after the creation is complete so that this is displayed in the middle in the OrcaSlicer.
+**Note:** In Fusion360, the model must be moved again by 0.5mm in the X & Y direction after the creation is complete so that this is displayed in the middle in the OrcaSlicer.
 
 The following should be noted with the model, the following buttons and texts should either not be covered by the model or completely and not just partially:
 
