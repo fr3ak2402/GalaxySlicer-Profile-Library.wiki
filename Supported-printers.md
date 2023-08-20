@@ -16,6 +16,7 @@
 | Chiron | | ✅ | ✅ |  | ✅ | ✅ |
 | Kobra Plus | | ✅ | ✅ |  | ✅ | ✅ |
 | Kobra Max | | ✅ | ✅ |  | ✅ | ✅ |
+| Kobra 2 | | ✅ | ✅ |  | ✅ | ✅ |
 | Viper | | ✅ | ✅ |  | ✅ | ✅ |
 | i3 Mega S | | ✅ | ✅ |  | ✅ | ✅ |
 
