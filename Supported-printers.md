@@ -61,11 +61,11 @@
 
 ## Custom¹
 
-| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle | 1.0 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| Klipper | | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Marlin | | ✅ | ✅ | ✅ | ✅ | ✅ |
-| RepRap | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Klipper | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Marlin | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| RepRap | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Elegoo
 
