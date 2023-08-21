@@ -113,6 +113,13 @@
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | S235 EVO | | ✅ | ✅ |  | ✅ | ✅ |
 
+## Kingroon
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| KP3S Pro S1 | | ✅ | ✅ |  | ✅ | ✅ |
+| KP3S Pro V2 | | ✅ | ✅ |  | ✅ | ✅ |
+
 ## Lotmaxx
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
