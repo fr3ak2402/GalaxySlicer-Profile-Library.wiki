@@ -38,6 +38,16 @@
 | BX | | ✅ | ✅ |  | ✅ | ✅ |
 | Hurakan | | ✅ | ✅ |  | ✅ | ✅ |
 
+## Craftbot
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| FLOW | | ✅ | ✅ |  | ✅ | ✅ |
+| FLOW XL | | ✅ | ✅ |  | ✅ | ✅ |
+| FLOW Wide XL | | ✅ | ✅ |  | ✅ | ✅ |
+| FLOW IDEX | Dual, Left, Right, Mirror, Parallel, Backup | ✅ | ✅ |  | ✅ | ✅ |
+| FLOW IDEX XL | Dual, Left, Right, Mirror, Parallel, Backup | ✅ | ✅ |  | ✅ | ✅ |
+
 ## Creality
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
@@ -192,6 +202,7 @@
 | SV05 | | ✅ | ✅ |  | ✅ | ✅ |
 | SV06 | | ✅ | ✅ |  | ✅ | ✅ |
 | SV06 Plus | | ✅ | ✅ |  | ✅ | ✅ |
+| SV07 | | ✅ | ✅ |  | ✅ | ✅ |
 
 ## Tronxy
 
