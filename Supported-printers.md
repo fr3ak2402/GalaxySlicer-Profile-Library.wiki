@@ -94,6 +94,12 @@
 | Neptune 4 Pro | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune X | | ✅ | ✅ |  | ✅ | ✅ |
 
+## Flashforge
+
+| Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| Creator 3 V2| | ✅ | ✅ |  | ✅ | ✅ |
+
 ## FLSun
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
