@@ -171,6 +171,7 @@
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | E3 | IDEX | ✅ | ✅ |  | ✅ | ✅ |
+| E3CF | IDEX | ✅ | ✅ |  | ✅ | ✅ |
 | Pro2 | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
 | Pro2 Plus | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
 | Pro3 | Dual, Left, Right | ✅ | ✅ |  | ✅ | ✅ |
