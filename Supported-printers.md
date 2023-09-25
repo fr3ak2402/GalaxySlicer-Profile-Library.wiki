@@ -101,7 +101,7 @@
 | Neptune X | | ✅ | ✅ |  | ✅ | ✅ |
 
 ## Flashforge
-Adventurer 5M Pro
+
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | Adventurer 5M | |  | ✅ |  | ✅ |  |
