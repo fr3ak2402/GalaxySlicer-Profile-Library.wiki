@@ -98,6 +98,8 @@
 | Neptune 3 Max | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 4 | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune 4 Pro | | ✅ | ✅ |  | ✅ | ✅ |
+| Neptune 4 Plus | | ✅ | ✅ |  | ✅ | ✅ |
+| Neptune 4 Max | | ✅ | ✅ |  | ✅ | ✅ |
 | Neptune X | | ✅ | ✅ |  | ✅ | ✅ |
 
 ## Flashforge
