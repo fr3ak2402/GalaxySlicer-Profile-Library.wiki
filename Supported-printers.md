@@ -169,6 +169,7 @@
 
 | Model | Variant | 0.2 Nozzle | 0.4 Nozzle | 0.5 Nozzle | 0.6 Nozzle | 0.8 Nozzle |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| I-Fast | | ✅ | ✅ |  | ✅ | ✅ |
 | X-Plus | | ✅ | ✅ |  | ✅ | ✅ |
 | X-Max | | ✅ | ✅ |  | ✅ | ✅ |
 | X-CF Pro | | ✅ | ✅ |  | ✅ | ✅ |
